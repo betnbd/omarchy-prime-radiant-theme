@@ -1,0 +1,15 @@
+# Generated locally by Omarchy; regenerated from colors.toml on repo installation.
+/alacritty.toml
+/foot.ini
+/ghostty.conf
+/kitty.conf
+/*.lua
+/vscode.json
+
+# Local design tools, development notes, and intermediate assets.
+/design/
+/FILE-AUDIT.md
+/VALIDATION.md
+/BACKGROUND-IDEAS.md
+__pycache__/
+.DS_Store

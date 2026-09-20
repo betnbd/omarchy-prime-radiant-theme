@@ -1,0 +1,36 @@
+# Prime Radiant — deep navy, warm parchment, radiant gold.
+mode = "dark"
+
+accent = "#dfba72"
+selection = "#4a402c"
+muted = "#536782"
+
+background = "#101a2b"
+dark_background = "#0b1220"
+darker_background = "#070c16"
+lighter_background = "#1b2b42"
+
+foreground = "#e8e0cf"
+dark_foreground = "#91a1b7"
+light_foreground = "#c7cbd2"
+bright_foreground = "#fff1d6"
+
+red = "#de8275"
+yellow = "#dfba72"
+orange = "#dfa477"
+green = "#b5bd8a"
+# ANSI slot 6 is cool silver, deliberately not cyan.
+cyan = "#a6b2d1"
+blue = "#89a4e0"
+magenta = "#b9a0d2"
+brown = "#9a8066"
+
+bright_red = "#efaa9b"
+bright_yellow = "#f5d797"
+bright_green = "#d0d6a5"
+bright_cyan = "#ced5e6"
+bright_blue = "#b2c4f1"
+bright_magenta = "#d3bce7"
+
+hyprland_active_border = "rgba(dfba72ff) rgba(f5d797ee) 45deg"
+hyprland_inactive_border = "rgba(34445ecc)"
