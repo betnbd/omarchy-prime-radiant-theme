@@ -40,7 +40,7 @@ No cyan accent: the ANSI slot named `cyan` uses cool silver for compatibility. A
 
 ## Theme coverage
 
-Built for current Omarchy's `colors.toml` and Quickshell theme system. Includes shell and lock-screen styling, an unlock mark, btop, Chromium, Helix, keyboard lighting, and bundled Yaru-blue icon selection. Omarchy generates terminal and executable editor/window-manager configurations from the palette during installation. Additional Obsidian and VS Code color snapshots are included in the repository.
+Built for current Omarchy's `colors.toml` and Quickshell theme system. Includes shell and lock-screen styling, an unlock mark, btop, Chromium, Helix, keyboard lighting, and bundled Yaru-blue icon selection. Omarchy generates terminal and executable editor/window-manager configurations from the palette during installation. The keyboard override uses the primary gold accent in six-digit RGB format (`dfba72`). The Obsidian and VS Code color snapshots are available in the repository for manual use. The marketplace installer skips those two files.
 
 The theme switcher uses a real 16:9 desktop screenshot in the familiar four-pane layout.
 
